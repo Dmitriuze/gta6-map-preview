@@ -697,3 +697,66 @@ main h2 .accent { color: #ff9f72; }
   .site-nav a { white-space: nowrap; padding: 7px 10px; font-size: 13px; }
   .site-header .cta { margin-left: auto; min-height: 38px; padding: 7px 13px; font-size: 13px; }
 }
+
+/* Quests catalog: light minimalist hub, closer to the in-map book sheet. */
+main:has(.eyebrow--pink) .hero { padding: 8px 0 0; }
+main:has(.eyebrow--pink) .hero h1 { font-size: clamp(30px, 5vw, 44px); margin-bottom: 8px; }
+main:has(.eyebrow--pink) .hero .lead { font-size: 15px; line-height: 1.55; max-width: 720px; margin-bottom: 14px; }
+main:has(.eyebrow--pink) .hero .stats { display: none; }
+main:has(.eyebrow--pink) .hero .panel {
+  margin: 12px 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+main:has(.eyebrow--pink) .hero .panel .eyebrow { margin-bottom: 7px; font-size: 10.5px; }
+main:has(.eyebrow--pink) .hero .toc.toc--3 { display: flex; flex-wrap: wrap; gap: 6px; }
+main:has(.eyebrow--pink) .hero .toc a {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 248, 234, 0.03);
+  font-size: 12.5px;
+  font-weight: 600;
+  gap: 6px;
+}
+main:has(.eyebrow--pink) .hero .toc a:hover { background: rgba(255, 248, 234, 0.07); }
+main:has(.eyebrow--pink) .hero .toc .num { min-width: auto; font-size: 11px; color: rgba(255, 248, 234, 0.46); }
+main:has(.eyebrow--pink) .hero-actions { margin: 14px 0 4px; gap: 8px; }
+main:has(.eyebrow--pink) .cta { min-height: 40px; padding: 8px 16px; font-size: 13.5px; }
+main:has(.eyebrow--pink) section h2 { font-size: 21px; margin: 26px 0 4px; letter-spacing: 0.02em; }
+main:has(.eyebrow--pink) .link-list { margin: 0 0 4px; }
+main:has(.eyebrow--pink) .link-list a {
+  align-items: baseline;
+  gap: 9px;
+  padding: 9px 6px;
+  border-radius: 8px;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+main:has(.eyebrow--pink) .link-list a:hover { background: rgba(255, 248, 234, 0.045); color: var(--cream); }
+main:has(.eyebrow--pink) .link-list .num {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: rgba(255, 248, 234, 0.36);
+  min-width: 24px;
+}
+main:has(.eyebrow--pink) .link-list .name {
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--cream);
+}
+main:has(.eyebrow--pink) .link-list .name .muted {
+  font-weight: 500;
+  font-size: 12.5px;
+  color: rgba(255, 248, 234, 0.52);
+}
+main:has(.eyebrow--pink) .link-list .meta {
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 248, 234, 0.44);
+}
+main:has(.eyebrow--pink) .panel--accent { display: none; }
