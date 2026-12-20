@@ -4,8 +4,7 @@
 
 ## Основные разделы
 
-- [Интерактивная карта GTA 6](https://dmitriuze.github.io/gta6-map-preview/map/) — карта с отметками прогресса, выбором активностей и синхронизацией аккаунта.
-- [Главная страница](https://dmitriuze.github.io/gta6-map-preview/) — описание проекта и частые вопросы.
+- [Интерактивная карта GTA 6](https://dmitriuze.github.io/gta6-map-preview/) — карта с отметками прогресса, выбором активностей и синхронизацией аккаунта.
 - [Все активности и коллекции](https://dmitriuze.github.io/gta6-map-preview/activities/) — 73 разделов: коллекционные карточки, оружие, гонки, каскадёрские трюки, притоны и другие точки.
 - [Все квесты GTA 6](https://dmitriuze.github.io/gta6-map-preview/quests/) — 206 квестов с прохождениями, главами и точками старта.
 - [Чек-лист GTA 6 на 100%](https://dmitriuze.github.io/gta6-map-preview/100-percent/) — требования достижения A Long Road, миссии и испытания.
